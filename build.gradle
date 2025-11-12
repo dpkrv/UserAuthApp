@@ -1,0 +1,21 @@
+plugins {
+    id 'war'
+    id 'java'
+}
+
+group = 'ru.synergy.academy'
+version = '1.0-SNAPSHOT'
+sourceCompatibility = '17'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    providedCompile 'jakarta.servlet:jakarta.servlet-api:6.0.0'
+}
+
+war {
+    archiveFileName = 'UserAuthApp.war'
+    webAppDirName = 'src/main/webapp'
+}
